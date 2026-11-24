@@ -20,8 +20,8 @@
     },
     "2026": {
       "gold": "Injured Reserve (Billy Haid)",
-      "silver": "Just please don't get hurt!! \ud83d\ude4f (Ron Baker)",
-      "bronze": "Team Draft order (Wes Colson)",
+      "silver": "Team Draft order (Wes Colson)",
+      "bronze": "Just please don't get hurt!! \ud83d\ude4f (Ron Baker)",
       "last": "THE G-MEN (TRAVIS GIBSON)"
     }
   },
@@ -4051,6 +4051,72 @@
       "m2": "Wes Colson",
       "t2": "Team Draft order",
       "s2": 184.98
+    },
+    "2026_W11_Jared Schneider_vs_Miles Spainhower": {
+      "year": 2026,
+      "week": 11,
+      "is_playoff": false,
+      "m1": "Jared Schneider",
+      "t1": "Show me them TDs",
+      "s1": 155.46,
+      "m2": "Miles Spainhower",
+      "t2": "The American Dream",
+      "s2": 139.1
+    },
+    "2026_W11_Eric King_vs_Ron Baker": {
+      "year": 2026,
+      "week": 11,
+      "is_playoff": false,
+      "m1": "Eric King",
+      "t1": "55 TDs 55 Punts 55 FGs 55 INTs",
+      "s1": 117.88,
+      "m2": "Ron Baker",
+      "t2": "Just please don't get hurt!! \ud83d\ude4f",
+      "s2": 107.56
+    },
+    "2026_W11_Kurt Claycomb_vs_jeremy bayless": {
+      "year": 2026,
+      "week": 11,
+      "is_playoff": false,
+      "m1": "Kurt Claycomb",
+      "t1": "Skatteboo boo",
+      "s1": 92.36,
+      "m2": "jeremy bayless",
+      "t2": "Make Fantasy Great Again",
+      "s2": 112.94
+    },
+    "2026_W11_Robert Kendall_vs_trentan busey": {
+      "year": 2026,
+      "week": 11,
+      "is_playoff": false,
+      "m1": "Robert Kendall",
+      "t1": "Team Kendall",
+      "s1": 106.36,
+      "m2": "trentan busey",
+      "t2": "Team Busey",
+      "s2": 169.28
+    },
+    "2026_W11_Roman Bayless_vs_TRAVIS GIBSON": {
+      "year": 2026,
+      "week": 11,
+      "is_playoff": false,
+      "m1": "Roman Bayless",
+      "t1": "Team Freedom",
+      "s1": 109.68,
+      "m2": "TRAVIS GIBSON",
+      "t2": "THE G-MEN",
+      "s2": 104.06
+    },
+    "2026_W11_Billy Haid_vs_Wes Colson": {
+      "year": 2026,
+      "week": 11,
+      "is_playoff": false,
+      "m1": "Billy Haid",
+      "t1": "Injured Reserve",
+      "s1": 79.84,
+      "m2": "Wes Colson",
+      "t2": "Team Draft order",
+      "s2": 136.9
     }
   },
   "finishes": {
@@ -4098,16 +4164,16 @@
     },
     "2026": {
       "Billy Haid": 1,
-      "Ron Baker": 2,
-      "Wes Colson": 3,
-      "Robert Kendall": 4,
-      "trentan busey": 5,
-      "Roman Bayless": 6,
-      "jeremy bayless": 7,
-      "Kurt Claycomb": 8,
-      "Eric King": 9,
-      "Miles Spainhower": 10,
-      "Jared Schneider": 11,
+      "Wes Colson": 2,
+      "Ron Baker": 3,
+      "trentan busey": 4,
+      "Roman Bayless": 5,
+      "jeremy bayless": 6,
+      "Robert Kendall": 7,
+      "Eric King": 8,
+      "Jared Schneider": 9,
+      "Kurt Claycomb": 10,
+      "Miles Spainhower": 11,
       "TRAVIS GIBSON": 12
     }
   },
