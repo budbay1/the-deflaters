@@ -4117,6 +4117,72 @@
       "m2": "Wes Colson",
       "t2": "Team Draft order",
       "s2": 136.9
+    },
+    "2026_W12_Miles Spainhower_vs_Ron Baker": {
+      "year": 2026,
+      "week": 12,
+      "is_playoff": false,
+      "m1": "Miles Spainhower",
+      "t1": "The American Dream",
+      "s1": 122.24,
+      "m2": "Ron Baker",
+      "t2": "Just please don't get hurt!! \ud83d\ude4f",
+      "s2": 141.6
+    },
+    "2026_W12_Eric King_vs_jeremy bayless": {
+      "year": 2026,
+      "week": 12,
+      "is_playoff": false,
+      "m1": "Eric King",
+      "t1": "55 TDs 55 Punts 55 FGs 55 INTs",
+      "s1": 83.2,
+      "m2": "jeremy bayless",
+      "t2": "Make Fantasy Great Again",
+      "s2": 175.4
+    },
+    "2026_W12_Kurt Claycomb_vs_Robert Kendall": {
+      "year": 2026,
+      "week": 12,
+      "is_playoff": false,
+      "m1": "Kurt Claycomb",
+      "t1": "Skatteboo boo",
+      "s1": 119.64,
+      "m2": "Robert Kendall",
+      "t2": "Team Kendall",
+      "s2": 142.34
+    },
+    "2026_W12_TRAVIS GIBSON_vs_trentan busey": {
+      "year": 2026,
+      "week": 12,
+      "is_playoff": false,
+      "m1": "TRAVIS GIBSON",
+      "t1": "THE G-MEN",
+      "s1": 148.8,
+      "m2": "trentan busey",
+      "t2": "Team Busey",
+      "s2": 155.48
+    },
+    "2026_W12_Billy Haid_vs_Roman Bayless": {
+      "year": 2026,
+      "week": 12,
+      "is_playoff": false,
+      "m1": "Billy Haid",
+      "t1": "Injured Reserve",
+      "s1": 87.32,
+      "m2": "Roman Bayless",
+      "t2": "Team Freedom",
+      "s2": 85.96
+    },
+    "2026_W12_Jared Schneider_vs_Wes Colson": {
+      "year": 2026,
+      "week": 12,
+      "is_playoff": false,
+      "m1": "Jared Schneider",
+      "t1": "Show me them TDs",
+      "s1": 98.48,
+      "m2": "Wes Colson",
+      "t2": "Team Draft order",
+      "s2": 194.74
     }
   },
   "finishes": {
@@ -4167,9 +4233,9 @@
       "Wes Colson": 2,
       "Ron Baker": 3,
       "trentan busey": 4,
-      "Roman Bayless": 5,
-      "jeremy bayless": 6,
-      "Robert Kendall": 7,
+      "jeremy bayless": 5,
+      "Robert Kendall": 6,
+      "Roman Bayless": 7,
       "Eric King": 8,
       "Jared Schneider": 9,
       "Kurt Claycomb": 10,
