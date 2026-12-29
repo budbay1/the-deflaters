@@ -125554,7 +125554,1892 @@
           "luck_delta": -0.455
         }
       ],
-      "16": [],
+      "16": [
+        {
+          "team": "Injured Reserve (Billy Haid)",
+          "manager": "Billy Haid",
+          "opp": "Make Fantasy Great Again (jeremy bayless)",
+          "opp_manager": "jeremy bayless",
+          "actual": 123.2,
+          "proj": 136.91,
+          "diff": -13.71,
+          "opp_actual": 122.7,
+          "opp_proj": 139.79,
+          "optimal": 129.7,
+          "result": "W",
+          "coach_eff": 95.0,
+          "players": [
+            {
+              "name": "Bijan Robinson",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 4430807
+            },
+            {
+              "name": "Brock Bowers",
+              "pos": "TE",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 19.0,
+              "proj": 17.37,
+              "playerId": 4432665
+            },
+            {
+              "name": "Quinshon Judkins",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 5.0,
+              "proj": 12.23,
+              "playerId": 4685702
+            },
+            {
+              "name": "DJ Moore",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 14.0,
+              "proj": 12.71,
+              "playerId": 3915416
+            },
+            {
+              "name": "Jared Goff",
+              "pos": "QB",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 15.0,
+              "proj": 21.15,
+              "playerId": 3046779
+            },
+            {
+              "name": "Kyle Monangai",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 8.3,
+              "proj": 11.19,
+              "playerId": 4608686
+            },
+            {
+              "name": "Ka'imi Fairbairn",
+              "pos": "K",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 4.0,
+              "proj": 9.41,
+              "playerId": 2971573
+            },
+            {
+              "name": "Jaguars D/ST",
+              "pos": "D/ST",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 5.0,
+              "proj": 5.02,
+              "playerId": -16030
+            },
+            {
+              "name": "Khalil Shakir",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 23.3,
+              "proj": 11.89,
+              "playerId": 4373678
+            },
+            {
+              "name": "Cam Ward",
+              "pos": "QB",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 8.5,
+              "proj": 24.42,
+              "playerId": 4688380
+            },
+            {
+              "name": "Sean Tucker",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 21.9,
+              "proj": 18.55,
+              "playerId": 4430871
+            },
+            {
+              "name": "Xavier Restrepo",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 7.0,
+              "proj": 11.09,
+              "playerId": 4431353
+            },
+            {
+              "name": "Ravens D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 10.0,
+              "proj": 6.78,
+              "playerId": -16033
+            },
+            {
+              "name": "Tyler Bass",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 6.0,
+              "proj": 9.0,
+              "playerId": 3917232
+            },
+            {
+              "name": "Brian Robinson Jr.",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 5.2,
+              "proj": 13.91,
+              "playerId": 4241474
+            }
+          ],
+          "all_play_w": 6,
+          "all_play_l": 5,
+          "luck_delta": 0.455
+        },
+        {
+          "team": "Make Fantasy Great Again (jeremy bayless)",
+          "manager": "jeremy bayless",
+          "opp": "Injured Reserve (Billy Haid)",
+          "opp_manager": "Billy Haid",
+          "actual": 122.7,
+          "proj": 139.79,
+          "diff": -17.09,
+          "opp_actual": 123.2,
+          "opp_proj": 139.79,
+          "optimal": 135.1,
+          "result": "L",
+          "coach_eff": 90.8,
+          "players": [
+            {
+              "name": "Jaxon Smith-Njigba",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 27.2,
+              "proj": 19.95,
+              "playerId": 4430878
+            },
+            {
+              "name": "Breece Hall",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 8.0,
+              "proj": 13.07,
+              "playerId": 4427366
+            },
+            {
+              "name": "DeVonta Smith",
+              "pos": "WR",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 7.4,
+              "proj": 15.09,
+              "playerId": 4241478
+            },
+            {
+              "name": "Tee Higgins",
+              "pos": "WR",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 7.3,
+              "proj": 13.74,
+              "playerId": 4239993
+            },
+            {
+              "name": "D'Andre Swift",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 22.0,
+              "proj": 15.91,
+              "playerId": 4259545
+            },
+            {
+              "name": "Marvin Harrison Jr.",
+              "pos": "WR",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 18.6,
+              "proj": 9.31,
+              "playerId": 4432708
+            },
+            {
+              "name": "DK Metcalf",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 8.7,
+              "proj": 10.72,
+              "playerId": 4047650
+            },
+            {
+              "name": "Caleb Williams",
+              "pos": "QB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 9.4,
+              "proj": 23.12,
+              "playerId": 4431611
+            },
+            {
+              "name": "George Kittle",
+              "pos": "TE",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 4.7,
+              "proj": 13.1,
+              "playerId": 3040151
+            },
+            {
+              "name": "Jordan Mason",
+              "pos": "RB",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 8.5,
+              "proj": 7.93,
+              "playerId": 4360569
+            },
+            {
+              "name": "Zach Charbonnet",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 4426385
+            },
+            {
+              "name": "Seahawks D/ST",
+              "pos": "D/ST",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 9.0,
+              "proj": 7.06,
+              "playerId": -16026
+            },
+            {
+              "name": "Braelon Allen",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 20.0,
+              "proj": 11.54,
+              "playerId": 4685247
+            },
+            {
+              "name": "Will Reichard",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 6.0,
+              "proj": 9.31,
+              "playerId": 4567104
+            },
+            {
+              "name": "Texans D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 10.0,
+              "proj": 7.31,
+              "playerId": -16034
+            }
+          ],
+          "all_play_w": 5,
+          "all_play_l": 6,
+          "luck_delta": -0.455
+        },
+        {
+          "team": "Team Draft order (Wes Colson)",
+          "manager": "Wes Colson",
+          "opp": "Just pls stay healthy!!  \ud83d\ude4f (Ron Baker)",
+          "opp_manager": "Ron Baker",
+          "actual": 140.68,
+          "proj": 140.69,
+          "diff": -0.01,
+          "opp_actual": 161.66,
+          "opp_proj": 154.45,
+          "optimal": 143.28,
+          "result": "L",
+          "coach_eff": 98.2,
+          "players": [
+            {
+              "name": "Jahmyr Gibbs",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 24.4,
+              "proj": 26.51,
+              "playerId": 4429795
+            },
+            {
+              "name": "Rashee Rice",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 19.6,
+              "proj": 8.83,
+              "playerId": 4428331
+            },
+            {
+              "name": "Trey McBride",
+              "pos": "TE",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 4.2,
+              "proj": 14.64,
+              "playerId": 4361307
+            },
+            {
+              "name": "Davante Adams",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 16800
+            },
+            {
+              "name": "Jaylen Waddle",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 9.9,
+              "proj": 9.81,
+              "playerId": 4372016
+            },
+            {
+              "name": "Joe Burrow",
+              "pos": "QB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 29.48,
+              "proj": 22.73,
+              "playerId": 3915511
+            },
+            {
+              "name": "Jaylen Warren",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 4.1,
+              "proj": 14.06,
+              "playerId": 4569987
+            },
+            {
+              "name": "Trevor Lawrence",
+              "pos": "QB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 17.64,
+              "proj": 23.07,
+              "playerId": 4360310
+            },
+            {
+              "name": "Chuba Hubbard",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 17.7,
+              "proj": 18.91,
+              "playerId": 4241416
+            },
+            {
+              "name": "Rachaad White",
+              "pos": "RB",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 6.6,
+              "proj": 4.26,
+              "playerId": 4697815
+            },
+            {
+              "name": "T.J. Hockenson",
+              "pos": "TE",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 9.4,
+              "proj": 11.57,
+              "playerId": 4036133
+            },
+            {
+              "name": "Cam Little",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 18.0,
+              "proj": 11.39,
+              "playerId": 4686361
+            },
+            {
+              "name": "Mack Hollins",
+              "pos": "WR",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 0.0,
+              "proj": 9.53,
+              "playerId": 2991662
+            },
+            {
+              "name": "Xavier Worthy",
+              "pos": "WR",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 0.2,
+              "proj": 4.96,
+              "playerId": 4683062
+            },
+            {
+              "name": "Chargers D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 8.0,
+              "proj": 6.77,
+              "playerId": -16024
+            }
+          ],
+          "all_play_w": 7,
+          "all_play_l": 4,
+          "luck_delta": -0.636
+        },
+        {
+          "team": "Just pls stay healthy!!  \ud83d\ude4f (Ron Baker)",
+          "manager": "Ron Baker",
+          "opp": "Team Draft order (Wes Colson)",
+          "opp_manager": "Wes Colson",
+          "actual": 161.66,
+          "proj": 154.45,
+          "diff": 7.21,
+          "opp_actual": 140.68,
+          "opp_proj": 154.45,
+          "optimal": 189.2,
+          "result": "W",
+          "coach_eff": 85.4,
+          "players": [
+            {
+              "name": "Kenneth Walker III",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 17.1,
+              "proj": 19.52,
+              "playerId": 4567048
+            },
+            {
+              "name": "George Pickens",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 31.3,
+              "proj": 14.5,
+              "playerId": 4426354
+            },
+            {
+              "name": "Travis Etienne Jr.",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 6.7,
+              "proj": 14.92,
+              "playerId": 4239996
+            },
+            {
+              "name": "Tony Pollard",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 20.5,
+              "proj": 22.08,
+              "playerId": 3916148
+            },
+            {
+              "name": "Harold Fannin Jr.",
+              "pos": "TE",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 10.9,
+              "proj": 11.65,
+              "playerId": 5083076
+            },
+            {
+              "name": "Christian Watson",
+              "pos": "WR",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 10.06,
+              "proj": 16.29,
+              "playerId": 4248528
+            },
+            {
+              "name": "Jameson Williams",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 16.0,
+              "proj": 14.44,
+              "playerId": 4426388
+            },
+            {
+              "name": "Jordan Love",
+              "pos": "QB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 19.2,
+              "proj": 21.48,
+              "playerId": 4036378
+            },
+            {
+              "name": "James Cook III",
+              "pos": "RB",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 13.6,
+              "proj": 15.97,
+              "playerId": 4379399
+            },
+            {
+              "name": "Caleb Douglas",
+              "pos": "WR",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 26.0,
+              "proj": 10.37,
+              "playerId": 4869645
+            },
+            {
+              "name": "Jacory Croskey-Merritt",
+              "pos": "RB",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 21.2,
+              "proj": 9.83,
+              "playerId": 4575131
+            },
+            {
+              "name": "Browns D/ST",
+              "pos": "D/ST",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 17.0,
+              "proj": 6.85,
+              "playerId": -16005
+            },
+            {
+              "name": "Matt Gay",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 10.0,
+              "proj": 10.78,
+              "playerId": 4249087
+            },
+            {
+              "name": "Saints D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 13.0,
+              "proj": 7.74,
+              "playerId": -16018
+            },
+            {
+              "name": "Reggie Virgil",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 4.5,
+              "proj": 9.22,
+              "playerId": 4869132
+            }
+          ],
+          "all_play_w": 11,
+          "all_play_l": 0,
+          "luck_delta": 0.0
+        },
+        {
+          "team": "Team Busey (trentan busey)",
+          "manager": "trentan busey",
+          "opp": "Team Kendall (Robert Kendall)",
+          "opp_manager": "Robert Kendall",
+          "actual": 82.94,
+          "proj": 136.76,
+          "diff": -53.82,
+          "opp_actual": 146.12,
+          "opp_proj": 137.95,
+          "optimal": 107.44,
+          "result": "L",
+          "coach_eff": 77.2,
+          "players": [
+            {
+              "name": "Javonte Williams",
+              "pos": "RB",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 5.9,
+              "proj": 16.35,
+              "playerId": 4361579
+            },
+            {
+              "name": "Bhayshul Tuten",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 11.5,
+              "proj": 18.24,
+              "playerId": 4882093
+            },
+            {
+              "name": "Rome Odunze",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 9.6,
+              "proj": 12.47,
+              "playerId": 4431299
+            },
+            {
+              "name": "Matthew Golden",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 16.5,
+              "proj": 16.49,
+              "playerId": 4701936
+            },
+            {
+              "name": "Brock Purdy",
+              "pos": "QB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 2.64,
+              "proj": 22.7,
+              "playerId": 4361741
+            },
+            {
+              "name": "Vikings D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 7.0,
+              "proj": 7.08,
+              "playerId": -16016
+            },
+            {
+              "name": "Mike Evans",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 16737
+            },
+            {
+              "name": "Jonah Coleman",
+              "pos": "RB",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 8.2,
+              "proj": 14.78,
+              "playerId": 4702555
+            },
+            {
+              "name": "Deebo Samuel Sr.",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 3126486
+            },
+            {
+              "name": "Broncos D/ST",
+              "pos": "D/ST",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 7.0,
+              "proj": 4.04,
+              "playerId": -16007
+            },
+            {
+              "name": "Justice Hill",
+              "pos": "RB",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 17.3,
+              "proj": 11.29,
+              "playerId": 4038441
+            },
+            {
+              "name": "Harrison Wallace III",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 9.0,
+              "proj": 10.18,
+              "playerId": 4699354
+            },
+            {
+              "name": "Kyle Pitts Sr.",
+              "pos": "TE",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 6.6,
+              "proj": 9.28,
+              "playerId": 4360248
+            },
+            {
+              "name": "Joey Slye",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 6.0,
+              "proj": 9.19,
+              "playerId": 3124084
+            },
+            {
+              "name": "Antonio Williams",
+              "pos": "WR",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 21.3,
+              "proj": 9.28,
+              "playerId": 5081432
+            }
+          ],
+          "all_play_w": 2,
+          "all_play_l": 9,
+          "luck_delta": -0.182
+        },
+        {
+          "team": "Team Kendall (Robert Kendall)",
+          "manager": "Robert Kendall",
+          "opp": "Team Busey (trentan busey)",
+          "opp_manager": "trentan busey",
+          "actual": 146.12,
+          "proj": 137.95,
+          "diff": 8.17,
+          "opp_actual": 82.94,
+          "opp_proj": 137.95,
+          "optimal": 146.12,
+          "result": "W",
+          "coach_eff": 100.0,
+          "players": [
+            {
+              "name": "CeeDee Lamb",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 11.2,
+              "proj": 19.61,
+              "playerId": 4241389
+            },
+            {
+              "name": "Justin Jefferson",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 11.9,
+              "proj": 19.66,
+              "playerId": 4262921
+            },
+            {
+              "name": "Josh Allen",
+              "pos": "QB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 32.14,
+              "proj": 23.82,
+              "playerId": 3918298
+            },
+            {
+              "name": "Kyren Williams",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 10.6,
+              "proj": 9.39,
+              "playerId": 4430737
+            },
+            {
+              "name": "Tyler Warren",
+              "pos": "TE",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 21.3,
+              "proj": 10.18,
+              "playerId": 4431459
+            },
+            {
+              "name": "Dak Prescott",
+              "pos": "QB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 25.88,
+              "proj": 21.19,
+              "playerId": 2577417
+            },
+            {
+              "name": "Rico Dowdle",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 4.1,
+              "proj": 10.01,
+              "playerId": 4038815
+            },
+            {
+              "name": "Steelers D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 10.0,
+              "proj": 6.2,
+              "playerId": -16023
+            },
+            {
+              "name": "Tre Tucker",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 1.8,
+              "proj": 10.2,
+              "playerId": 4428718
+            },
+            {
+              "name": "Omarion Hampton",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 10.8,
+              "proj": 14.11,
+              "playerId": 4685382
+            },
+            {
+              "name": "Chase McLaughlin",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 16.0,
+              "proj": 7.92,
+              "playerId": 3150744
+            },
+            {
+              "name": "Chig Okonkwo",
+              "pos": "TE",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 4.6,
+              "proj": 6.8,
+              "playerId": 4360635
+            },
+            {
+              "name": "Elic Ayomanor",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 7.2,
+              "proj": 11.96,
+              "playerId": 4883647
+            },
+            {
+              "name": "Emanuel Wilson",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 13.9,
+              "proj": 13.31,
+              "playerId": 4887558
+            },
+            {
+              "name": "Dylan Sampson",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 11.68,
+              "proj": 11.18,
+              "playerId": 5081397
+            }
+          ],
+          "all_play_w": 8,
+          "all_play_l": 3,
+          "luck_delta": 0.273
+        },
+        {
+          "team": "Team Freedom (Roman Bayless)",
+          "manager": "Roman Bayless",
+          "opp": "Show me them TDs (Jared Schneider)",
+          "opp_manager": "Jared Schneider",
+          "actual": 111.04,
+          "proj": 110.21,
+          "diff": 0.83,
+          "opp_actual": 77.66,
+          "opp_proj": 117.37,
+          "optimal": 122.92,
+          "result": "W",
+          "coach_eff": 90.3,
+          "players": [
+            {
+              "name": "Chase Brown",
+              "pos": "RB",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 4362238
+            },
+            {
+              "name": "Garrett Wilson",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 25.6,
+              "proj": 12.53,
+              "playerId": 4569618
+            },
+            {
+              "name": "Chris Olave",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 16.9,
+              "proj": 15.45,
+              "playerId": 4361370
+            },
+            {
+              "name": "Colston Loveland",
+              "pos": "TE",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 5.2,
+              "proj": 9.92,
+              "playerId": 4723086
+            },
+            {
+              "name": "Jalen Hurts",
+              "pos": "QB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 4040715
+            },
+            {
+              "name": "Parker Washington",
+              "pos": "WR",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 1.4,
+              "proj": 17.41,
+              "playerId": 4432620
+            },
+            {
+              "name": "Jakobi Meyers",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 15.6,
+              "proj": 11.54,
+              "playerId": 3916433
+            },
+            {
+              "name": "Jordan Addison",
+              "pos": "WR",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 7.2,
+              "proj": 11.33,
+              "playerId": 4429205
+            },
+            {
+              "name": "Rams D/ST",
+              "pos": "D/ST",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 1.0,
+              "proj": 6.91,
+              "playerId": -16014
+            },
+            {
+              "name": "Tyler Allgeier",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 15.5,
+              "proj": 8.69,
+              "playerId": 4373626
+            },
+            {
+              "name": "Hunter Henry",
+              "pos": "TE",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 3.7,
+              "proj": 8.23,
+              "playerId": 3046439
+            },
+            {
+              "name": "Kirk Cousins",
+              "pos": "QB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 13.34,
+              "proj": 17.56,
+              "playerId": 14880
+            },
+            {
+              "name": "Jason Sanders",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 10.0,
+              "proj": 12.66,
+              "playerId": 3124679
+            },
+            {
+              "name": "Jerry Jeudy",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 2.2,
+              "proj": 4.75,
+              "playerId": 4241463
+            },
+            {
+              "name": "Jaylen Wright",
+              "pos": "RB",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 4.58,
+              "proj": 5.43,
+              "playerId": 4682745
+            },
+            {
+              "name": "Commanders D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 9.0,
+              "proj": 6.14,
+              "playerId": -16028
+            }
+          ],
+          "all_play_w": 3,
+          "all_play_l": 8,
+          "luck_delta": 0.727
+        },
+        {
+          "team": "Show me them TDs (Jared Schneider)",
+          "manager": "Jared Schneider",
+          "opp": "Team Freedom (Roman Bayless)",
+          "opp_manager": "Roman Bayless",
+          "actual": 77.66,
+          "proj": 117.37,
+          "diff": -39.71,
+          "opp_actual": 111.04,
+          "opp_proj": 117.37,
+          "optimal": 99.44,
+          "result": "L",
+          "coach_eff": 78.1,
+          "players": [
+            {
+              "name": "Christian McCaffrey",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 9.7,
+              "proj": 19.59,
+              "playerId": 3117251
+            },
+            {
+              "name": "Derrick Henry",
+              "pos": "RB",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 0.4,
+              "proj": 15.38,
+              "playerId": 3043078
+            },
+            {
+              "name": "Malik Nabers",
+              "pos": "WR",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 6.6,
+              "proj": 14.97,
+              "playerId": 4595348
+            },
+            {
+              "name": "Ladd McConkey",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 10.2,
+              "proj": 13.35,
+              "playerId": 4612826
+            },
+            {
+              "name": "Carnell Tate",
+              "pos": "WR",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 4871023
+            },
+            {
+              "name": "RJ Harvey",
+              "pos": "RB",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 13.2,
+              "proj": 12.4,
+              "playerId": 4568490
+            },
+            {
+              "name": "Bo Nix",
+              "pos": "QB",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 20.44,
+              "proj": 20.57,
+              "playerId": 4426338
+            },
+            {
+              "name": "Josh Downs",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 7.2,
+              "proj": 9.01,
+              "playerId": 4688813
+            },
+            {
+              "name": "Blake Corum",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 15.5,
+              "proj": 16.36,
+              "playerId": 4429096
+            },
+            {
+              "name": "Romeo Doubs",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 1.7,
+              "proj": 8.53,
+              "playerId": 4361432
+            },
+            {
+              "name": "Emmett Johnson",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 7.42,
+              "proj": 9.34,
+              "playerId": 4832955
+            },
+            {
+              "name": "Bears D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 8.0,
+              "proj": 4.77,
+              "playerId": -16003
+            },
+            {
+              "name": "C.J. Stroud",
+              "pos": "QB",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 18.06,
+              "proj": 20.92,
+              "playerId": 4432577
+            },
+            {
+              "name": "Jake Bates",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 4.0,
+              "proj": 9.71,
+              "playerId": 4689936
+            },
+            {
+              "name": "Cade Otton",
+              "pos": "TE",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 4.6,
+              "proj": 8.28,
+              "playerId": 4243331
+            }
+          ],
+          "all_play_w": 1,
+          "all_play_l": 10,
+          "luck_delta": -0.091
+        },
+        {
+          "team": "55 TDs 55 Punts 55 FGs 55 INTs (Eric King)",
+          "manager": "Eric King",
+          "opp": "The American Dream (Miles Spainhower)",
+          "opp_manager": "Miles Spainhower",
+          "actual": 147.02,
+          "proj": 118.3,
+          "diff": 28.72,
+          "opp_actual": 148.12,
+          "opp_proj": 125.84,
+          "optimal": 156.62,
+          "result": "L",
+          "coach_eff": 93.9,
+          "players": [
+            {
+              "name": "Ashton Jeanty",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 25.7,
+              "proj": 18.98,
+              "playerId": 4890973
+            },
+            {
+              "name": "Zay Flowers",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 10.9,
+              "proj": 13.98,
+              "playerId": 4429615
+            },
+            {
+              "name": "Emeka Egbuka",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 22.9,
+              "proj": 9.91,
+              "playerId": 4567750
+            },
+            {
+              "name": "Luther Burden III",
+              "pos": "WR",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 5.2,
+              "proj": 13.16,
+              "playerId": 4685278
+            },
+            {
+              "name": "Matthew Stafford",
+              "pos": "QB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 3.64,
+              "proj": 12.37,
+              "playerId": 12483
+            },
+            {
+              "name": "Brandon Aubrey",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 8.0,
+              "proj": 8.44,
+              "playerId": 3953687
+            },
+            {
+              "name": "Woody Marks",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 9.9,
+              "proj": 12.1,
+              "playerId": 4429059
+            },
+            {
+              "name": "Tank Dell",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 4366031
+            },
+            {
+              "name": "Buccaneers D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 12.0,
+              "proj": 7.28,
+              "playerId": -16027
+            },
+            {
+              "name": "Malachi Fields",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 1.9,
+              "proj": 8.14,
+              "playerId": 4682648
+            },
+            {
+              "name": "Dalton Kincaid",
+              "pos": "TE",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 18.1,
+              "proj": 7.72,
+              "playerId": 4385690
+            },
+            {
+              "name": "Jalen Coker",
+              "pos": "WR",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 14.8,
+              "proj": 11.09,
+              "playerId": 4695883
+            },
+            {
+              "name": "Justin Tucker",
+              "pos": "K",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 8.0,
+              "proj": 8.75,
+              "playerId": 15683
+            },
+            {
+              "name": "Jayden Daniels",
+              "pos": "QB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 15.42,
+              "proj": 14.89,
+              "playerId": 4426348
+            },
+            {
+              "name": "Denzel Boston",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 18.9,
+              "proj": 11.84,
+              "playerId": 4832800
+            }
+          ],
+          "all_play_w": 9,
+          "all_play_l": 2,
+          "luck_delta": -0.818
+        },
+        {
+          "team": "The American Dream (Miles Spainhower)",
+          "manager": "Miles Spainhower",
+          "opp": "55 TDs 55 Punts 55 FGs 55 INTs (Eric King)",
+          "opp_manager": "Eric King",
+          "actual": 148.12,
+          "proj": 125.84,
+          "diff": 22.28,
+          "opp_actual": 147.02,
+          "opp_proj": 125.84,
+          "optimal": 148.12,
+          "result": "W",
+          "coach_eff": 100.0,
+          "players": [
+            {
+              "name": "Ja'Marr Chase",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 14.0,
+              "proj": 20.25,
+              "playerId": 4362628
+            },
+            {
+              "name": "Josh Jacobs",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 5.6,
+              "proj": 15.85,
+              "playerId": 4047365
+            },
+            {
+              "name": "Bucky Irving",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 4596448
+            },
+            {
+              "name": "Lamar Jackson",
+              "pos": "QB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 3916387
+            },
+            {
+              "name": "Travis Kelce",
+              "pos": "TE",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 12.0,
+              "proj": 12.0,
+              "playerId": 15847
+            },
+            {
+              "name": "Kaelon Black",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 1.92,
+              "proj": 5.73,
+              "playerId": 4696044
+            },
+            {
+              "name": "49ers D/ST",
+              "pos": "D/ST",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 5.0,
+              "proj": 5.17,
+              "playerId": -16025
+            },
+            {
+              "name": "Konata Mumpfield",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 13.3,
+              "proj": 9.01,
+              "playerId": 4710855
+            },
+            {
+              "name": "Bills D/ST",
+              "pos": "D/ST",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 1.0,
+              "proj": 4.27,
+              "playerId": -16002
+            },
+            {
+              "name": "Pat Bryant",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 27.1,
+              "proj": 12.71,
+              "playerId": 4600981
+            },
+            {
+              "name": "Keenan Allen",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 14.9,
+              "proj": 11.72,
+              "playerId": 15818
+            },
+            {
+              "name": "Kalif Raymond",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 3.02,
+              "proj": 8.34,
+              "playerId": 2973405
+            },
+            {
+              "name": "Spencer Rattler",
+              "pos": "QB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 30.52,
+              "proj": 20.98,
+              "playerId": 4426339
+            },
+            {
+              "name": "Evan McPherson",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 13.0,
+              "proj": 8.22,
+              "playerId": 4360234
+            },
+            {
+              "name": "Jets D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 15.0,
+              "proj": 6.9,
+              "playerId": -16020
+            },
+            {
+              "name": "Josh Williams",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 2.7,
+              "proj": 8.2,
+              "playerId": 4568024
+            }
+          ],
+          "all_play_w": 10,
+          "all_play_l": 1,
+          "luck_delta": 0.091
+        },
+        {
+          "team": "Skatteboo boo (Kurt Claycomb)",
+          "manager": "Kurt Claycomb",
+          "opp": "THE G-MEN (TRAVIS GIBSON)",
+          "opp_manager": "TRAVIS GIBSON",
+          "actual": 68.48,
+          "proj": 100.25,
+          "diff": -31.77,
+          "opp_actual": 118.22,
+          "opp_proj": 117.61,
+          "optimal": 98.08,
+          "result": "L",
+          "coach_eff": 69.8,
+          "players": [
+            {
+              "name": "Jonathan Taylor",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 13.5,
+              "proj": 17.56,
+              "playerId": 4242335
+            },
+            {
+              "name": "Drake London",
+              "pos": "WR",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 4426502
+            },
+            {
+              "name": "Nico Collins",
+              "pos": "WR",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 4.3,
+              "proj": 13.01,
+              "playerId": 4258173
+            },
+            {
+              "name": "Cam Skattebo",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 4.3,
+              "proj": 10.04,
+              "playerId": 4696981
+            },
+            {
+              "name": "Alec Pierce",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 4360078
+            },
+            {
+              "name": "Sam LaPorta",
+              "pos": "TE",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 5.5,
+              "proj": 9.83,
+              "playerId": 4430027
+            },
+            {
+              "name": "Patrick Mahomes",
+              "pos": "QB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 17.84,
+              "proj": 17.42,
+              "playerId": 3139477
+            },
+            {
+              "name": "KC Concepcion",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 5.82,
+              "proj": 11.83,
+              "playerId": 4870653
+            },
+            {
+              "name": "Dohnte Meyers",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 5.22,
+              "proj": 7.09,
+              "playerId": 4384852
+            },
+            {
+              "name": "Treylon Burks",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 0.0,
+              "playerId": 4567156
+            },
+            {
+              "name": "Devin Singletary",
+              "pos": "RB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 4.0,
+              "proj": 0.0,
+              "playerId": 4040761
+            },
+            {
+              "name": "Packers D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 7.0,
+              "proj": 3.55,
+              "playerId": -16009
+            },
+            {
+              "name": "Omar Cooper Jr.",
+              "pos": "WR",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 16.2,
+              "proj": 7.94,
+              "playerId": 4723820
+            },
+            {
+              "name": "Ameer Abdullah",
+              "pos": "RB",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 7.7,
+              "proj": 2.62,
+              "playerId": 2576336
+            },
+            {
+              "name": "Spencer Shrader",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 5.0,
+              "proj": 9.92,
+              "playerId": 4571557
+            },
+            {
+              "name": "Panthers D/ST",
+              "pos": "D/ST",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 17.0,
+              "proj": 6.2,
+              "playerId": -16029
+            }
+          ],
+          "all_play_w": 0,
+          "all_play_l": 11,
+          "luck_delta": 0.0
+        },
+        {
+          "team": "THE G-MEN (TRAVIS GIBSON)",
+          "manager": "TRAVIS GIBSON",
+          "opp": "Skatteboo boo (Kurt Claycomb)",
+          "opp_manager": "Kurt Claycomb",
+          "actual": 118.22,
+          "proj": 117.61,
+          "diff": 0.61,
+          "opp_actual": 68.48,
+          "opp_proj": 117.61,
+          "optimal": 137.72,
+          "result": "W",
+          "coach_eff": 85.8,
+          "players": [
+            {
+              "name": "Jeremiyah Love",
+              "pos": "RB",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 13.8,
+              "proj": 8.37,
+              "playerId": 4870808
+            },
+            {
+              "name": "Tetairoa McMillan",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 21.7,
+              "proj": 13.71,
+              "playerId": 4685472
+            },
+            {
+              "name": "Aaron Jones Sr.",
+              "pos": "RB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 12.5,
+              "proj": 10.53,
+              "playerId": 3042519
+            },
+            {
+              "name": "Rhamondre Stevenson",
+              "pos": "RB",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 8.4,
+              "proj": 17.04,
+              "playerId": 4569173
+            },
+            {
+              "name": "Isaiah Likely",
+              "pos": "TE",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 22.6,
+              "proj": 13.89,
+              "playerId": 4361050
+            },
+            {
+              "name": "Stefon Diggs",
+              "pos": "WR",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 1.7,
+              "proj": 10.42,
+              "playerId": 2976212
+            },
+            {
+              "name": "Bryce Young",
+              "pos": "QB",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 15.28,
+              "proj": 17.98,
+              "playerId": 4685720
+            },
+            {
+              "name": "Rashid Shaheed",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 4.64,
+              "proj": 7.58,
+              "playerId": 4032473
+            },
+            {
+              "name": "Ollie Gordon II",
+              "pos": "RB",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 15.8,
+              "proj": 13.28,
+              "playerId": 4711533
+            },
+            {
+              "name": "Amon-Ra St. Brown",
+              "pos": "WR",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 15.4,
+              "proj": 15.36,
+              "playerId": 4374302
+            },
+            {
+              "name": "Lions D/ST",
+              "pos": "D/ST",
+              "started": false,
+              "audit": "Costly Bench",
+              "pts": 7.0,
+              "proj": 7.05,
+              "playerId": -16008
+            },
+            {
+              "name": "Xavier Hutchinson",
+              "pos": "WR",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 3.5,
+              "proj": 9.61,
+              "playerId": 4686422
+            },
+            {
+              "name": "Fernando Mendoza",
+              "pos": "QB",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 11.24,
+              "proj": 25.4,
+              "playerId": 4837248
+            },
+            {
+              "name": "Dawson Knox",
+              "pos": "TE",
+              "started": false,
+              "audit": "Correct Bench",
+              "pts": 0.0,
+              "proj": 3.76,
+              "playerId": 3930086
+            },
+            {
+              "name": "Giants D/ST",
+              "pos": "D/ST",
+              "started": true,
+              "audit": "Starter Bust",
+              "pts": 7.0,
+              "proj": 2.76,
+              "playerId": -16019
+            },
+            {
+              "name": "Cameron Dicker",
+              "pos": "K",
+              "started": true,
+              "audit": "Smart Start",
+              "pts": 9.0,
+              "proj": 8.34,
+              "playerId": 4362081
+            }
+          ],
+          "all_play_w": 4,
+          "all_play_l": 7,
+          "luck_delta": 0.636
+        }
+      ],
       "17": []
     }
   },
@@ -130225,6 +132110,72 @@
       "m2": "TRAVIS GIBSON",
       "t2": "THE G-MEN",
       "s2": 138.02
+    },
+    "2026_W16_Billy Haid_vs_jeremy bayless": {
+      "year": 2026,
+      "week": 16,
+      "is_playoff": true,
+      "m1": "Billy Haid",
+      "t1": "Injured Reserve",
+      "s1": 123.2,
+      "m2": "jeremy bayless",
+      "t2": "Make Fantasy Great Again",
+      "s2": 122.7
+    },
+    "2026_W16_Ron Baker_vs_Wes Colson": {
+      "year": 2026,
+      "week": 16,
+      "is_playoff": true,
+      "m1": "Ron Baker",
+      "t1": "Just pls stay healthy!!  \ud83d\ude4f",
+      "s1": 161.66,
+      "m2": "Wes Colson",
+      "t2": "Team Draft order",
+      "s2": 140.68
+    },
+    "2026_W16_Robert Kendall_vs_trentan busey": {
+      "year": 2026,
+      "week": 16,
+      "is_playoff": true,
+      "m1": "Robert Kendall",
+      "t1": "Team Kendall",
+      "s1": 146.12,
+      "m2": "trentan busey",
+      "t2": "Team Busey",
+      "s2": 82.94
+    },
+    "2026_W16_Jared Schneider_vs_Roman Bayless": {
+      "year": 2026,
+      "week": 16,
+      "is_playoff": true,
+      "m1": "Jared Schneider",
+      "t1": "Show me them TDs",
+      "s1": 77.66,
+      "m2": "Roman Bayless",
+      "t2": "Team Freedom",
+      "s2": 111.04
+    },
+    "2026_W16_Eric King_vs_Miles Spainhower": {
+      "year": 2026,
+      "week": 16,
+      "is_playoff": true,
+      "m1": "Eric King",
+      "t1": "55 TDs 55 Punts 55 FGs 55 INTs",
+      "s1": 147.02,
+      "m2": "Miles Spainhower",
+      "t2": "The American Dream",
+      "s2": 148.12
+    },
+    "2026_W16_Kurt Claycomb_vs_TRAVIS GIBSON": {
+      "year": 2026,
+      "week": 16,
+      "is_playoff": true,
+      "m1": "Kurt Claycomb",
+      "t1": "Skatteboo boo",
+      "s1": 68.48,
+      "m2": "TRAVIS GIBSON",
+      "t2": "THE G-MEN",
+      "s2": 118.22
     }
   },
   "season_payouts": {
@@ -130311,20 +132262,20 @@
     },
     "2026": {
       "pf_leader_team": "Make Fantasy Great Again (jeremy bayless)",
-      "pf_leader_pts": 2226.6,
+      "pf_leader_pts": 2349.3,
       "pf_leader_prize": 100.0,
       "top_three_pf": [
         {
           "team": "Make Fantasy Great Again (jeremy bayless)",
-          "pts": 2226.6
+          "pts": 2349.3
         },
         {
           "team": "Team Draft order (Wes Colson)",
-          "pts": 2203.82
+          "pts": 2344.5
         },
         {
           "team": "Just pls stay healthy!!  \ud83d\ude4f (Ron Baker)",
-          "pts": 2161.7
+          "pts": 2323.36
         }
       ],
       "high_game_team": "Team Draft order (Wes Colson)",
@@ -137393,8 +139344,8 @@
         "playerId": 4429795,
         "position": "",
         "manager": "Wes Colson",
-        "total_points": 383.1,
-        "surplus_value": 84.6
+        "total_points": 407.5,
+        "surplus_value": 109.0
       },
       {
         "overall": 2,
@@ -137423,8 +139374,8 @@
         "playerId": 4242335,
         "position": "",
         "manager": "Kurt Claycomb",
-        "total_points": 238.6,
-        "surplus_value": -55.4
+        "total_points": 252.1,
+        "surplus_value": -41.9
       },
       {
         "overall": 5,
@@ -137433,8 +139384,8 @@
         "playerId": 4362628,
         "position": "",
         "manager": "Miles Spainhower",
-        "total_points": 275.7,
-        "surplus_value": -16.8
+        "total_points": 289.7,
+        "surplus_value": -2.8
       },
       {
         "overall": 6,
@@ -137443,8 +139394,8 @@
         "playerId": 4430878,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 354.76,
-        "surplus_value": 63.76
+        "total_points": 381.96,
+        "surplus_value": 90.96
       },
       {
         "overall": 7,
@@ -137453,8 +139404,8 @@
         "playerId": 3117251,
         "position": "",
         "manager": "Jared Schneider",
-        "total_points": 312.9,
-        "surplus_value": 23.4
+        "total_points": 322.6,
+        "surplus_value": 33.1
       },
       {
         "overall": 8,
@@ -137463,8 +139414,8 @@
         "playerId": 4374302,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 264.84,
-        "surplus_value": -23.16
+        "total_points": 280.24,
+        "surplus_value": -7.76
       },
       {
         "overall": 9,
@@ -137473,8 +139424,8 @@
         "playerId": 4241389,
         "position": "",
         "manager": "Robert Kendall",
-        "total_points": 297.6,
-        "surplus_value": 11.1
+        "total_points": 308.8,
+        "surplus_value": 22.3
       },
       {
         "overall": 10,
@@ -137493,8 +139444,8 @@
         "playerId": 4379399,
         "position": "",
         "manager": "TRAVIS GIBSON",
-        "total_points": 259.3,
-        "surplus_value": -24.2
+        "total_points": 272.9,
+        "surplus_value": -10.6
       },
       {
         "overall": 12,
@@ -137503,8 +139454,8 @@
         "playerId": 4890973,
         "position": "",
         "manager": "Eric King",
-        "total_points": 226.4,
-        "surplus_value": -55.6
+        "total_points": 252.1,
+        "surplus_value": -29.9
       },
       {
         "overall": 13,
@@ -137523,8 +139474,8 @@
         "playerId": 4870808,
         "position": "",
         "manager": "TRAVIS GIBSON",
-        "total_points": 53.4,
-        "surplus_value": -225.6
+        "total_points": 67.2,
+        "surplus_value": -211.8
       },
       {
         "overall": 15,
@@ -137543,8 +139494,8 @@
         "playerId": 4262921,
         "position": "",
         "manager": "Robert Kendall",
-        "total_points": 216.3,
-        "surplus_value": -59.7
+        "total_points": 228.2,
+        "surplus_value": -47.8
       },
       {
         "overall": 17,
@@ -137553,8 +139504,8 @@
         "playerId": 4567048,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 250.7,
-        "surplus_value": -23.8
+        "total_points": 267.8,
+        "surplus_value": -6.7
       },
       {
         "overall": 18,
@@ -137563,8 +139514,8 @@
         "playerId": 3043078,
         "position": "",
         "manager": "Jared Schneider",
-        "total_points": 211.98,
-        "surplus_value": -61.02
+        "total_points": 212.38,
+        "surplus_value": -60.62
       },
       {
         "overall": 19,
@@ -137573,8 +139524,8 @@
         "playerId": 4427366,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 104.8,
-        "surplus_value": -166.7
+        "total_points": 112.8,
+        "surplus_value": -158.7
       },
       {
         "overall": 20,
@@ -137583,8 +139534,8 @@
         "playerId": 4047365,
         "position": "",
         "manager": "Miles Spainhower",
-        "total_points": 90.1,
-        "surplus_value": -179.9
+        "total_points": 95.7,
+        "surplus_value": -174.3
       },
       {
         "overall": 21,
@@ -137603,8 +139554,8 @@
         "playerId": 4685382,
         "position": "",
         "manager": "trentan busey",
-        "total_points": 124.8,
-        "surplus_value": -142.2
+        "total_points": 135.6,
+        "surplus_value": -131.4
       },
       {
         "overall": 23,
@@ -137613,8 +139564,8 @@
         "playerId": 4432665,
         "position": "",
         "manager": "Billy Haid",
-        "total_points": 178.3,
-        "surplus_value": -87.2
+        "total_points": 197.3,
+        "surplus_value": -68.2
       },
       {
         "overall": 24,
@@ -137623,8 +139574,8 @@
         "playerId": 4428331,
         "position": "",
         "manager": "Wes Colson",
-        "total_points": 112.0,
-        "surplus_value": -152.0
+        "total_points": 131.6,
+        "surplus_value": -132.4
       },
       {
         "overall": 25,
@@ -137633,8 +139584,8 @@
         "playerId": 4361307,
         "position": "",
         "manager": "Wes Colson",
-        "total_points": 231.5,
-        "surplus_value": -31.0
+        "total_points": 235.7,
+        "surplus_value": -26.8
       },
       {
         "overall": 26,
@@ -137653,8 +139604,8 @@
         "playerId": 4361579,
         "position": "",
         "manager": "trentan busey",
-        "total_points": 242.1,
-        "surplus_value": -17.4
+        "total_points": 248.0,
+        "surplus_value": -11.5
       },
       {
         "overall": 28,
@@ -137663,8 +139614,8 @@
         "playerId": 4258173,
         "position": "",
         "manager": "Kurt Claycomb",
-        "total_points": 175.5,
-        "surplus_value": -82.5
+        "total_points": 179.8,
+        "surplus_value": -78.2
       },
       {
         "overall": 29,
@@ -137683,8 +139634,8 @@
         "playerId": 4241478,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 157.0,
-        "surplus_value": -98.0
+        "total_points": 164.4,
+        "surplus_value": -90.6
       },
       {
         "overall": 31,
@@ -137693,8 +139644,8 @@
         "playerId": 4595348,
         "position": "",
         "manager": "Jared Schneider",
-        "total_points": 207.1,
-        "surplus_value": -46.4
+        "total_points": 213.7,
+        "surplus_value": -39.8
       },
       {
         "overall": 32,
@@ -137703,8 +139654,8 @@
         "playerId": 4426354,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 202.6,
-        "surplus_value": -49.4
+        "total_points": 233.9,
+        "surplus_value": -18.1
       },
       {
         "overall": 33,
@@ -137713,8 +139664,8 @@
         "playerId": 3918298,
         "position": "",
         "manager": "Robert Kendall",
-        "total_points": 376.08,
-        "surplus_value": 125.58
+        "total_points": 408.22,
+        "surplus_value": 157.72
       },
       {
         "overall": 34,
@@ -137723,8 +139674,8 @@
         "playerId": 4569618,
         "position": "",
         "manager": "Roman Bayless",
-        "total_points": 174.9,
-        "surplus_value": -74.1
+        "total_points": 200.5,
+        "surplus_value": -48.5
       },
       {
         "overall": 35,
@@ -137733,8 +139684,8 @@
         "playerId": 4685472,
         "position": "",
         "manager": "TRAVIS GIBSON",
-        "total_points": 238.4,
-        "surplus_value": -9.1
+        "total_points": 260.1,
+        "surplus_value": 12.6
       },
       {
         "overall": 36,
@@ -137743,8 +139694,8 @@
         "playerId": 4429615,
         "position": "",
         "manager": "Eric King",
-        "total_points": 206.5,
-        "surplus_value": -39.5
+        "total_points": 217.4,
+        "surplus_value": -28.6
       },
       {
         "overall": 37,
@@ -137753,8 +139704,8 @@
         "playerId": 4567750,
         "position": "",
         "manager": "Eric King",
-        "total_points": 125.9,
-        "surplus_value": -118.6
+        "total_points": 148.8,
+        "surplus_value": -95.7
       },
       {
         "overall": 38,
@@ -137773,8 +139724,8 @@
         "playerId": 4361370,
         "position": "",
         "manager": "Roman Bayless",
-        "total_points": 235.4,
-        "surplus_value": -6.1
+        "total_points": 252.3,
+        "surplus_value": 10.8
       },
       {
         "overall": 40,
@@ -137783,8 +139734,8 @@
         "playerId": 4430737,
         "position": "",
         "manager": "Robert Kendall",
-        "total_points": 200.7,
-        "surplus_value": -39.3
+        "total_points": 211.3,
+        "surplus_value": -28.7
       },
       {
         "overall": 41,
@@ -137793,8 +139744,8 @@
         "playerId": 4239996,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 99.5,
-        "surplus_value": -139.0
+        "total_points": 106.2,
+        "surplus_value": -132.3
       },
       {
         "overall": 42,
@@ -137803,8 +139754,8 @@
         "playerId": 4612826,
         "position": "",
         "manager": "Jared Schneider",
-        "total_points": 117.6,
-        "surplus_value": -119.4
+        "total_points": 127.8,
+        "surplus_value": -109.2
       },
       {
         "overall": 43,
@@ -137813,8 +139764,8 @@
         "playerId": 4239993,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 212.9,
-        "surplus_value": -22.6
+        "total_points": 220.2,
+        "surplus_value": -15.3
       },
       {
         "overall": 44,
@@ -137833,8 +139784,8 @@
         "playerId": 4696981,
         "position": "",
         "manager": "Kurt Claycomb",
-        "total_points": 136.1,
-        "surplus_value": -96.4
+        "total_points": 140.4,
+        "surplus_value": -92.1
       },
       {
         "overall": 46,
@@ -137843,8 +139794,8 @@
         "playerId": 4882093,
         "position": "",
         "manager": "trentan busey",
-        "total_points": 183.6,
-        "surplus_value": -47.4
+        "total_points": 195.1,
+        "surplus_value": -35.9
       },
       {
         "overall": 47,
@@ -137853,8 +139804,8 @@
         "playerId": 4685702,
         "position": "",
         "manager": "Billy Haid",
-        "total_points": 127.2,
-        "surplus_value": -102.3
+        "total_points": 132.2,
+        "surplus_value": -97.3
       },
       {
         "overall": 48,
@@ -137873,8 +139824,8 @@
         "playerId": 4372016,
         "position": "",
         "manager": "Wes Colson",
-        "total_points": 132.1,
-        "surplus_value": -94.4
+        "total_points": 142.0,
+        "surplus_value": -84.5
       },
       {
         "overall": 50,
@@ -137883,8 +139834,8 @@
         "playerId": 3915416,
         "position": "",
         "manager": "Billy Haid",
-        "total_points": 162.3,
-        "surplus_value": -62.7
+        "total_points": 176.3,
+        "surplus_value": -48.7
       },
       {
         "overall": 51,
@@ -137893,8 +139844,8 @@
         "playerId": 4431299,
         "position": "",
         "manager": "trentan busey",
-        "total_points": 179.4,
-        "surplus_value": -44.1
+        "total_points": 189.0,
+        "surplus_value": -34.5
       },
       {
         "overall": 52,
@@ -137923,8 +139874,8 @@
         "playerId": 4259545,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 214.9,
-        "surplus_value": -4.1
+        "total_points": 236.9,
+        "surplus_value": 17.9
       },
       {
         "overall": 55,
@@ -137943,8 +139894,8 @@
         "playerId": 4426348,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 214.96,
-        "surplus_value": -1.04
+        "total_points": 230.38,
+        "surplus_value": 14.38
       },
       {
         "overall": 57,
@@ -137953,8 +139904,8 @@
         "playerId": 4431459,
         "position": "",
         "manager": "Robert Kendall",
-        "total_points": 120.9,
-        "surplus_value": -93.6
+        "total_points": 142.2,
+        "surplus_value": -72.3
       },
       {
         "overall": 58,
@@ -137963,8 +139914,8 @@
         "playerId": 4723086,
         "position": "",
         "manager": "Roman Bayless",
-        "total_points": 94.7,
-        "surplus_value": -118.3
+        "total_points": 99.9,
+        "surplus_value": -113.1
       },
       {
         "overall": 59,
@@ -137973,8 +139924,8 @@
         "playerId": 4426388,
         "position": "",
         "manager": "TRAVIS GIBSON",
-        "total_points": 196.7,
-        "surplus_value": -14.8
+        "total_points": 212.7,
+        "surplus_value": 1.2
       },
       {
         "overall": 60,
@@ -137983,8 +139934,8 @@
         "playerId": 4685278,
         "position": "",
         "manager": "Eric King",
-        "total_points": 190.9,
-        "surplus_value": -19.1
+        "total_points": 196.1,
+        "surplus_value": -13.9
       },
       {
         "overall": 61,
@@ -138033,8 +139984,8 @@
         "playerId": 3916148,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 219.9,
-        "surplus_value": 17.4
+        "total_points": 240.4,
+        "surplus_value": 37.9
       },
       {
         "overall": 66,
@@ -138043,8 +139994,8 @@
         "playerId": 4568490,
         "position": "",
         "manager": "Jared Schneider",
-        "total_points": 118.8,
-        "surplus_value": -82.2
+        "total_points": 132.0,
+        "surplus_value": -69.0
       },
       {
         "overall": 67,
@@ -138053,8 +140004,8 @@
         "playerId": 4432708,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 87.2,
-        "surplus_value": -112.3
+        "total_points": 105.8,
+        "surplus_value": -93.7
       },
       {
         "overall": 68,
@@ -138113,8 +140064,8 @@
         "playerId": 3915511,
         "position": "",
         "manager": "Wes Colson",
-        "total_points": 376.44,
-        "surplus_value": 185.94
+        "total_points": 405.92,
+        "surplus_value": 215.42
       },
       {
         "overall": 74,
@@ -138133,8 +140084,8 @@
         "playerId": 4701936,
         "position": "",
         "manager": "trentan busey",
-        "total_points": 241.8,
-        "surplus_value": 54.3
+        "total_points": 258.3,
+        "surplus_value": 70.8
       },
       {
         "overall": 76,
@@ -138143,8 +140094,8 @@
         "playerId": 4430027,
         "position": "",
         "manager": "Kurt Claycomb",
-        "total_points": 136.7,
-        "surplus_value": -49.3
+        "total_points": 142.2,
+        "surplus_value": -43.8
       },
       {
         "overall": 77,
@@ -138153,8 +140104,8 @@
         "playerId": 4683062,
         "position": "",
         "manager": "Miles Spainhower",
-        "total_points": 89.3,
-        "surplus_value": -95.2
+        "total_points": 89.5,
+        "surplus_value": -95.0
       },
       {
         "overall": 78,
@@ -138163,8 +140114,8 @@
         "playerId": 4047650,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 141.8,
-        "surplus_value": -41.2
+        "total_points": 150.5,
+        "surplus_value": -32.5
       },
       {
         "overall": 79,
@@ -138173,8 +140124,8 @@
         "playerId": 4426338,
         "position": "",
         "manager": "Jared Schneider",
-        "total_points": 242.38,
-        "surplus_value": 60.88
+        "total_points": 262.82,
+        "surplus_value": 81.32
       },
       {
         "overall": 80,
@@ -138183,8 +140134,8 @@
         "playerId": 5083076,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 175.3,
-        "surplus_value": -4.7
+        "total_points": 186.2,
+        "surplus_value": 6.2
       },
       {
         "overall": 81,
@@ -138193,8 +140144,8 @@
         "playerId": 4360248,
         "position": "",
         "manager": "Robert Kendall",
-        "total_points": 85.1,
-        "surplus_value": -93.4
+        "total_points": 91.7,
+        "surplus_value": -86.8
       },
       {
         "overall": 82,
@@ -138203,8 +140154,8 @@
         "playerId": 4432620,
         "position": "",
         "manager": "Roman Bayless",
-        "total_points": 166.36,
-        "surplus_value": -10.64
+        "total_points": 167.76,
+        "surplus_value": -9.24
       },
       {
         "overall": 83,
@@ -138233,8 +140184,8 @@
         "playerId": 12483,
         "position": "",
         "manager": "Eric King",
-        "total_points": 240.5,
-        "surplus_value": 68.0
+        "total_points": 244.14,
+        "surplus_value": 71.64
       },
       {
         "overall": 86,
@@ -138243,8 +140194,8 @@
         "playerId": 3042519,
         "position": "",
         "manager": "TRAVIS GIBSON",
-        "total_points": 156.5,
-        "surplus_value": -14.5
+        "total_points": 169.0,
+        "surplus_value": -2.0
       },
       {
         "overall": 87,
@@ -138253,8 +140204,8 @@
         "playerId": 3916433,
         "position": "",
         "manager": "Roman Bayless",
-        "total_points": 147.6,
-        "surplus_value": -21.9
+        "total_points": 163.2,
+        "surplus_value": -6.3
       },
       {
         "overall": 88,
@@ -138263,8 +140214,8 @@
         "playerId": 4373678,
         "position": "",
         "manager": "Robert Kendall",
-        "total_points": 172.04,
-        "surplus_value": 4.04
+        "total_points": 195.34,
+        "surplus_value": 27.34
       },
       {
         "overall": 89,
@@ -138273,8 +140224,8 @@
         "playerId": 4248528,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 254.8,
-        "surplus_value": 88.3
+        "total_points": 264.86,
+        "surplus_value": 98.36
       },
       {
         "overall": 90,
@@ -138283,8 +140234,8 @@
         "playerId": 4688813,
         "position": "",
         "manager": "Jared Schneider",
-        "total_points": 127.42,
-        "surplus_value": -37.58
+        "total_points": 134.62,
+        "surplus_value": -30.38
       },
       {
         "overall": 91,
@@ -138293,8 +140244,8 @@
         "playerId": 4431611,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 256.56,
-        "surplus_value": 93.06
+        "total_points": 265.96,
+        "surplus_value": 102.46
       },
       {
         "overall": 92,
@@ -138303,8 +140254,8 @@
         "playerId": 15847,
         "position": "",
         "manager": "Miles Spainhower",
-        "total_points": 181.4,
-        "surplus_value": 19.4
+        "total_points": 193.4,
+        "surplus_value": 31.4
       },
       {
         "overall": 93,
@@ -138343,8 +140294,8 @@
         "playerId": 4569987,
         "position": "",
         "manager": "Wes Colson",
-        "total_points": 186.4,
-        "surplus_value": 30.4
+        "total_points": 190.5,
+        "surplus_value": 34.5
       },
       {
         "overall": 97,
@@ -138353,8 +140304,8 @@
         "playerId": 4360310,
         "position": "",
         "manager": "Wes Colson",
-        "total_points": 266.88,
-        "surplus_value": 112.38
+        "total_points": 284.52,
+        "surplus_value": 130.02
       },
       {
         "overall": 98,
@@ -138373,8 +140324,8 @@
         "playerId": 4361741,
         "position": "",
         "manager": "trentan busey",
-        "total_points": 360.54,
-        "surplus_value": 209.04
+        "total_points": 363.18,
+        "surplus_value": 211.68
       },
       {
         "overall": 100,
@@ -138383,8 +140334,8 @@
         "playerId": 3139477,
         "position": "",
         "manager": "Kurt Claycomb",
-        "total_points": 291.1,
-        "surplus_value": 141.1
+        "total_points": 308.94,
+        "surplus_value": 158.94
       },
       {
         "overall": 101,
@@ -138403,8 +140354,8 @@
         "playerId": 3040151,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 199.2,
-        "surplus_value": 52.2
+        "total_points": 203.9,
+        "surplus_value": 56.9
       },
       {
         "overall": 103,
@@ -138433,8 +140384,8 @@
         "playerId": 2577417,
         "position": "",
         "manager": "Robert Kendall",
-        "total_points": 355.16,
-        "surplus_value": 212.66
+        "total_points": 381.04,
+        "surplus_value": 238.54
       },
       {
         "overall": 106,
@@ -138453,8 +140404,8 @@
         "playerId": 4569173,
         "position": "",
         "manager": "TRAVIS GIBSON",
-        "total_points": 196.7,
-        "surplus_value": 57.2
+        "total_points": 205.1,
+        "surplus_value": 65.6
       },
       {
         "overall": 108,
@@ -138463,8 +140414,8 @@
         "playerId": -16034,
         "position": "",
         "manager": "Eric King",
-        "total_points": 77.0,
-        "surplus_value": -61.0
+        "total_points": 87.0,
+        "surplus_value": -51.0
       },
       {
         "overall": 109,
@@ -138473,8 +140424,8 @@
         "playerId": 3953687,
         "position": "",
         "manager": "Eric King",
-        "total_points": 121.0,
-        "surplus_value": -15.5
+        "total_points": 129.0,
+        "surplus_value": -7.5
       },
       {
         "overall": 110,
@@ -138493,8 +140444,8 @@
         "playerId": 4429205,
         "position": "",
         "manager": "Roman Bayless",
-        "total_points": 93.6,
-        "surplus_value": -39.9
+        "total_points": 100.8,
+        "surplus_value": -32.7
       },
       {
         "overall": 112,
@@ -138503,8 +140454,8 @@
         "playerId": 4038815,
         "position": "",
         "manager": "Robert Kendall",
-        "total_points": 75.4,
-        "surplus_value": -56.6
+        "total_points": 79.5,
+        "surplus_value": -52.5
       },
       {
         "overall": 113,
@@ -138513,8 +140464,8 @@
         "playerId": 2976212,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 159.9,
-        "surplus_value": 29.4
+        "total_points": 161.6,
+        "surplus_value": 31.1
       },
       {
         "overall": 114,
@@ -138533,8 +140484,8 @@
         "playerId": 4360569,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 77.3,
-        "surplus_value": -50.2
+        "total_points": 85.8,
+        "surplus_value": -41.7
       },
       {
         "overall": 116,
@@ -138543,8 +140494,8 @@
         "playerId": 4241463,
         "position": "",
         "manager": "Miles Spainhower",
-        "total_points": 19.7,
-        "surplus_value": -106.3
+        "total_points": 21.9,
+        "surplus_value": -104.1
       },
       {
         "overall": 117,
@@ -138573,8 +140524,8 @@
         "playerId": 3046779,
         "position": "",
         "manager": "Billy Haid",
-        "total_points": 299.7,
-        "surplus_value": 178.2
+        "total_points": 314.7,
+        "surplus_value": 193.2
       },
       {
         "overall": 120,
@@ -138583,8 +140534,8 @@
         "playerId": 4241416,
         "position": "",
         "manager": "Wes Colson",
-        "total_points": 329.5,
-        "surplus_value": 209.5
+        "total_points": 347.2,
+        "surplus_value": 227.2
       },
       {
         "overall": 121,
@@ -138593,8 +140544,8 @@
         "playerId": 4697815,
         "position": "",
         "manager": "Wes Colson",
-        "total_points": 105.08,
-        "surplus_value": -13.42
+        "total_points": 111.68,
+        "surplus_value": -6.82
       },
       {
         "overall": 122,
@@ -138603,8 +140554,8 @@
         "playerId": 4608686,
         "position": "",
         "manager": "Billy Haid",
-        "total_points": 113.9,
-        "surplus_value": -3.1
+        "total_points": 122.2,
+        "surplus_value": 5.2
       },
       {
         "overall": 123,
@@ -138613,8 +140564,8 @@
         "playerId": -16007,
         "position": "",
         "manager": "trentan busey",
-        "total_points": 68.0,
-        "surplus_value": -47.5
+        "total_points": 75.0,
+        "surplus_value": -40.5
       },
       {
         "overall": 124,
@@ -138623,8 +140574,8 @@
         "playerId": 4575131,
         "position": "",
         "manager": "Kurt Claycomb",
-        "total_points": 88.3,
-        "surplus_value": -25.7
+        "total_points": 109.5,
+        "surplus_value": -4.5
       },
       {
         "overall": 125,
@@ -138653,8 +140604,8 @@
         "playerId": 4429096,
         "position": "",
         "manager": "Jared Schneider",
-        "total_points": 192.5,
-        "surplus_value": 83.0
+        "total_points": 208.0,
+        "surplus_value": 98.5
       },
       {
         "overall": 128,
@@ -138663,8 +140614,8 @@
         "playerId": 4361050,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 207.3,
-        "surplus_value": 99.3
+        "total_points": 229.9,
+        "surplus_value": 121.9
       },
       {
         "overall": 129,
@@ -138683,8 +140634,8 @@
         "playerId": -16014,
         "position": "",
         "manager": "Roman Bayless",
-        "total_points": 87.0,
-        "surplus_value": -18.0
+        "total_points": 88.0,
+        "surplus_value": -17.0
       },
       {
         "overall": 131,
@@ -138703,8 +140654,8 @@
         "playerId": 4385690,
         "position": "",
         "manager": "Eric King",
-        "total_points": 100.9,
-        "surplus_value": -1.1
+        "total_points": 119.0,
+        "surplus_value": 17.0
       },
       {
         "overall": 133,
@@ -138733,8 +140684,8 @@
         "playerId": 4373626,
         "position": "",
         "manager": "Roman Bayless",
-        "total_points": 139.2,
-        "surplus_value": 41.7
+        "total_points": 154.7,
+        "surplus_value": 57.2
       },
       {
         "overall": 136,
@@ -138743,8 +140694,8 @@
         "playerId": -16023,
         "position": "",
         "manager": "Robert Kendall",
-        "total_points": 121.0,
-        "surplus_value": 25.0
+        "total_points": 131.0,
+        "surplus_value": 35.0
       },
       {
         "overall": 137,
@@ -138753,8 +140704,8 @@
         "playerId": 4032473,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 85.28,
-        "surplus_value": -9.22
+        "total_points": 89.92,
+        "surplus_value": -4.58
       },
       {
         "overall": 138,
@@ -138763,8 +140714,8 @@
         "playerId": 4361432,
         "position": "",
         "manager": "Jared Schneider",
-        "total_points": 77.1,
-        "surplus_value": -15.9
+        "total_points": 78.8,
+        "surplus_value": -14.2
       },
       {
         "overall": 139,
@@ -138773,8 +140724,8 @@
         "playerId": -16026,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 128.0,
-        "surplus_value": 36.5
+        "total_points": 137.0,
+        "surplus_value": 45.5
       },
       {
         "overall": 140,
@@ -138793,8 +140744,8 @@
         "playerId": 4870653,
         "position": "",
         "manager": "Kurt Claycomb",
-        "total_points": 154.14,
-        "surplus_value": 65.64
+        "total_points": 159.96,
+        "surplus_value": 71.46
       },
       {
         "overall": 142,
@@ -138833,8 +140784,8 @@
         "playerId": 4036133,
         "position": "",
         "manager": "Wes Colson",
-        "total_points": 151.4,
-        "surplus_value": 68.9
+        "total_points": 160.8,
+        "surplus_value": 78.3
       },
       {
         "overall": 146,
@@ -138843,8 +140794,8 @@
         "playerId": 4695883,
         "position": "",
         "manager": "Billy Haid",
-        "total_points": 120.76,
-        "surplus_value": 39.76
+        "total_points": 135.56,
+        "surplus_value": 54.56
       },
       {
         "overall": 147,
@@ -138883,8 +140834,8 @@
         "playerId": 4685247,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 157.3,
-        "surplus_value": 82.3
+        "total_points": 177.3,
+        "surplus_value": 102.3
       },
       {
         "overall": 151,
@@ -138903,8 +140854,8 @@
         "playerId": -16033,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 46.0,
-        "surplus_value": -26.0
+        "total_points": 56.0,
+        "surplus_value": -16.0
       },
       {
         "overall": 153,
@@ -138923,8 +140874,8 @@
         "playerId": 3046439,
         "position": "",
         "manager": "Roman Bayless",
-        "total_points": 126.7,
-        "surplus_value": 57.7
+        "total_points": 130.4,
+        "surplus_value": 61.4
       },
       {
         "overall": 155,
@@ -138943,8 +140894,8 @@
         "playerId": 4429059,
         "position": "",
         "manager": "Eric King",
-        "total_points": 115.0,
-        "surplus_value": 49.0
+        "total_points": 124.9,
+        "surplus_value": 58.9
       },
       {
         "overall": 157,
@@ -138953,8 +140904,8 @@
         "playerId": 5081397,
         "position": "",
         "manager": "Eric King",
-        "total_points": 38.1,
-        "surplus_value": -26.4
+        "total_points": 49.78,
+        "surplus_value": -14.72
       },
       {
         "overall": 158,
@@ -138963,8 +140914,8 @@
         "playerId": -16005,
         "position": "",
         "manager": "TRAVIS GIBSON",
-        "total_points": 26.0,
-        "surplus_value": -37.0
+        "total_points": 43.0,
+        "surplus_value": -20.0
       },
       {
         "overall": 159,
@@ -138993,8 +140944,8 @@
         "playerId": 4832800,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 113.64,
-        "surplus_value": 55.14
+        "total_points": 132.54,
+        "surplus_value": 74.04
       },
       {
         "overall": 162,
@@ -139033,8 +140984,8 @@
         "playerId": -16008,
         "position": "",
         "manager": "Kurt Claycomb",
-        "total_points": 63.0,
-        "surplus_value": 10.5
+        "total_points": 70.0,
+        "surplus_value": 17.5
       },
       {
         "overall": 166,
@@ -139043,8 +140994,8 @@
         "playerId": 4362081,
         "position": "",
         "manager": "trentan busey",
-        "total_points": 8.0,
-        "surplus_value": -43.0
+        "total_points": 17.0,
+        "surplus_value": -34.0
       },
       {
         "overall": 167,
@@ -139063,8 +141014,8 @@
         "playerId": -16024,
         "position": "",
         "manager": "Wes Colson",
-        "total_points": 1.0,
-        "surplus_value": -47.0
+        "total_points": 9.0,
+        "surplus_value": -39.0
       },
       {
         "overall": 169,
@@ -139083,8 +141034,8 @@
         "playerId": 2971573,
         "position": "",
         "manager": "Billy Haid",
-        "total_points": 130.0,
-        "surplus_value": 85.0
+        "total_points": 134.0,
+        "surplus_value": 89.0
       },
       {
         "overall": 171,
@@ -139113,8 +141064,8 @@
         "playerId": 4689936,
         "position": "",
         "manager": "Miles Spainhower",
-        "total_points": 81.0,
-        "surplus_value": 40.5
+        "total_points": 85.0,
+        "surplus_value": 44.5
       },
       {
         "overall": 174,
@@ -139123,8 +141074,8 @@
         "playerId": 4567104,
         "position": "",
         "manager": "jeremy bayless",
-        "total_points": 134.0,
-        "surplus_value": 94.0
+        "total_points": 140.0,
+        "surplus_value": 100.0
       },
       {
         "overall": 175,
@@ -139143,8 +141094,8 @@
         "playerId": 4686361,
         "position": "",
         "manager": "Ron Baker",
-        "total_points": 150.0,
-        "surplus_value": 110.0
+        "total_points": 168.0,
+        "surplus_value": 128.0
       },
       {
         "overall": 177,
@@ -139153,8 +141104,8 @@
         "playerId": 4428718,
         "position": "",
         "manager": "Robert Kendall",
-        "total_points": 150.8,
-        "surplus_value": 110.8
+        "total_points": 152.6,
+        "surplus_value": 112.6
       },
       {
         "overall": 178,
@@ -139173,8 +141124,8 @@
         "playerId": 4360234,
         "position": "",
         "manager": "TRAVIS GIBSON",
-        "total_points": 59.0,
-        "surplus_value": 19.0
+        "total_points": 72.0,
+        "surplus_value": 32.0
       },
       {
         "overall": 180,
@@ -139191,23 +141142,23 @@
   "career_rankings": {
     "season_pf": [
       {
+        "team": "Make Fantasy Great Again (jeremy bayless)",
+        "pts": 2349.3,
+        "year": 2026
+      },
+      {
+        "team": "Team Draft order (Wes Colson)",
+        "pts": 2344.5,
+        "year": 2026
+      },
+      {
         "team": "No Punt Intended  (Kurt Claycomb)",
         "pts": 2335.9,
         "year": 2025
       },
       {
-        "team": "Make Fantasy Great Again (jeremy bayless)",
-        "pts": 2226.6,
-        "year": 2026
-      },
-      {
-        "team": "Team Draft order (Wes Colson)",
-        "pts": 2203.82,
-        "year": 2026
-      },
-      {
         "team": "Just pls stay healthy!!  \ud83d\ude4f (Ron Baker)",
-        "pts": 2161.7,
+        "pts": 2323.36,
         "year": 2026
       },
       {
@@ -139221,6 +141172,16 @@
         "year": 2024
       },
       {
+        "team": "Team Busey (trentan busey)",
+        "pts": 2126.58,
+        "year": 2026
+      },
+      {
+        "team": "Team Kendall (Robert Kendall)",
+        "pts": 2126.44,
+        "year": 2026
+      },
+      {
         "team": "Team Kendall (Robert Kendall)",
         "pts": 2045.9,
         "year": 2024
@@ -139229,16 +141190,6 @@
         "team": "Team Draft order (Wes Colson)",
         "pts": 2045.54,
         "year": 2023
-      },
-      {
-        "team": "THE G-MEN (TRAVIS GIBSON)",
-        "pts": 2045.38,
-        "year": 2025
-      },
-      {
-        "team": "Team Busey (trentan busey)",
-        "pts": 2043.64,
-        "year": 2026
       }
     ],
     "game_teams": [
@@ -139424,14 +141375,14 @@
       "pos": "QB"
     },
     "high_season_pf": {
-      "team": "No Punt Intended  (Kurt Claycomb)",
-      "pts": 2335.9,
-      "year": 2025
+      "team": "Make Fantasy Great Again (jeremy bayless)",
+      "pts": 2349.3,
+      "year": 2026
     },
     "high_points_against": {
-      "team": "THE G-MEN (TRAVIS GIBSON)",
-      "pa": 2127.44,
-      "year": 2025
+      "team": "Show me them TDs (Jared Schneider)",
+      "pa": 2178.3,
+      "year": 2026
     },
     "max_margin": {
       "winner": "Puka Time (trentan busey)",
